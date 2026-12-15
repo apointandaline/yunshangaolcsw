@@ -14,16 +14,16 @@ export const SiteFooter = () => {
           <div>
             <div className="text-xs tracking-[0.3em] uppercase text-primary-foreground/60 mb-4">Practice</div>
             <ul className="space-y-2 text-sm">
-              <li><a href="#about" className="hover:text-accent transition-colors">About</a></li>
-              <li><a href="#services" className="hover:text-accent transition-colors">Services</a></li>
-              <li><a href="#approach" className="hover:text-accent transition-colors">Approach</a></li>
-              <li><a href="#faq" className="hover:text-accent transition-colors">FAQ</a></li>
+              <li><a href="#about" className="hover:text-accent transition-colors">Introduction</a></li>
+              <li><a href="#individual-therapy" className="hover:text-accent transition-colors">Individual Therapy</a></li>
+              <li><a href="#couples-therapy" className="hover:text-accent transition-colors">Couples Therapy</a></li>
+              <li><a href="#fees" className="hover:text-accent transition-colors">Fees</a></li>
+              <li><a href="#credentials" className="hover:text-accent transition-colors">Credentials</a></li>
             </ul>
           </div>
           <div>
             <div className="text-xs tracking-[0.3em] uppercase text-primary-foreground/60 mb-4">Contact</div>
             <ul className="space-y-2 text-sm">
-              <li><a href="tel:9299306339" className="hover:text-accent">(929) 930-6339</a></li>
               <li><a href="mailto:yunshangaolcsw@gmail.com" className="hover:text-accent">yunshangaolcsw@gmail.com</a></li>
               <li className="text-primary-foreground/60">Online sessions · NY & NJ</li>
             </ul>

@@ -3,11 +3,11 @@ import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const links = [
-  { href: "#about", label: "About" },
-  { href: "#services", label: "Services" },
-  { href: "#approach", label: "Approach" },
-  { href: "#process", label: "How It Works" },
-  { href: "#faq", label: "FAQ" },
+  { href: "#about", label: "Introduction" },
+  { href: "#individual-therapy", label: "Individual Therapy" },
+  { href: "#couples-therapy", label: "Couples Therapy" },
+  { href: "#fees", label: "Fees" },
+  { href: "#credentials", label: "Credentials" },
 ];
 
 export const SiteHeader = () => {

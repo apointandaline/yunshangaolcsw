@@ -1,13 +1,11 @@
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
 import { StickyCTA } from "@/components/StickyCTA";
-import { Hero } from "@/components/sections/Hero";
-import { About } from "@/components/sections/About";
-import { Services } from "@/components/sections/Services";
-import { Approach } from "@/components/sections/Approach";
-import { HowItWorks } from "@/components/sections/HowItWorks";
+import { Intro } from "@/components/sections/Intro";
+import { Therapy } from "@/components/sections/Therapy";
+import { Fees } from "@/components/sections/Fees";
+import { Credentials } from "@/components/sections/Credentials";
 
-import { FAQ } from "@/components/sections/FAQ";
 import { Contact } from "@/components/sections/Contact";
 
 const Index = () => {
@@ -15,12 +13,10 @@ const Index = () => {
     <div className="min-h-screen bg-background overflow-x-hidden">
       <SiteHeader />
       <main>
-        <Hero />
-        <About />
-        <Services />
-        <Approach />
-        <HowItWorks />
-        <FAQ />
+        <Intro />
+        <Therapy />
+        <Fees />
+        <Credentials />
         <Contact />
       </main>
       <SiteFooter />

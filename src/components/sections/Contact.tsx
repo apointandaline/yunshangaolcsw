@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
-import { Phone, Mail, MapPin, Calendar } from "lucide-react";
+import { Mail, MapPin, Calendar } from "lucide-react";
 import { toast } from "sonner";
 
 export const Contact = () => {
@@ -54,17 +54,6 @@ export const Contact = () => {
                 Book Consultation
               </a>
             </Button>
-            <Button
-              asChild
-              size="lg"
-              variant="outline"
-              className="rounded-full h-14 px-8 border-primary/30 text-primary hover:bg-primary-soft/40"
-            >
-              <a href="tel:9299306339">
-                <Phone className="h-4 w-4" />
-                Call (929) 930-6339
-              </a>
-            </Button>
           </div>
         </div>
       </section>
@@ -83,17 +72,6 @@ export const Contact = () => {
             </p>
 
             <ul className="mt-10 space-y-5">
-              <li className="flex items-start gap-4">
-                <span className="h-11 w-11 rounded-xl bg-primary-soft/60 text-primary inline-flex items-center justify-center shrink-0">
-                  <Phone className="h-5 w-5" />
-                </span>
-                <div>
-                  <div className="text-xs tracking-[0.2em] uppercase text-muted-foreground">Phone</div>
-                  <a href="tel:9299306339" className="font-serif text-2xl text-foreground hover:text-primary">
-                    (929) 930-6339
-                  </a>
-                </div>
-              </li>
               <li className="flex items-start gap-4">
                 <span className="h-11 w-11 rounded-xl bg-primary-soft/60 text-primary inline-flex items-center justify-center shrink-0">
                   <Mail className="h-5 w-5" />
