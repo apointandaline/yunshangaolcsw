@@ -17,8 +17,8 @@ export const SiteFooter = () => {
               <li><a href="#about" className="hover:text-accent transition-colors">Introduction</a></li>
               <li><a href="#individual-therapy" className="hover:text-accent transition-colors">Individual Therapy</a></li>
               <li><a href="#couples-therapy" className="hover:text-accent transition-colors">Couples Therapy</a></li>
-              <li><a href="#fees" className="hover:text-accent transition-colors">Fees</a></li>
               <li><a href="#credentials" className="hover:text-accent transition-colors">Credentials</a></li>
+              <li><a href="#fees" className="hover:text-accent transition-colors">Fees</a></li>
             </ul>
           </div>
           <div>

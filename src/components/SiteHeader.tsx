@@ -6,8 +6,8 @@ const links = [
   { href: "#about", label: "Introduction" },
   { href: "#individual-therapy", label: "Individual Therapy" },
   { href: "#couples-therapy", label: "Couples Therapy" },
-  { href: "#fees", label: "Fees" },
   { href: "#credentials", label: "Credentials" },
+  { href: "#fees", label: "Fees" },
 ];
 
 export const SiteHeader = () => {

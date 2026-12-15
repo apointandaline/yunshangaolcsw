@@ -21,7 +21,7 @@ const credentials = [
 
 export const Credentials = () => {
   return (
-    <section id="credentials" className="py-24 lg:py-32">
+    <section id="credentials" className="py-24 lg:py-32 bg-gradient-soft">
       <div className="container grid lg:grid-cols-12 gap-12 lg:gap-16">
         <div className="lg:col-span-4">
           <span className="text-xs tracking-[0.3em] uppercase text-accent font-medium">Credentials</span>

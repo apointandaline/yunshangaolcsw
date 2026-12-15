@@ -7,7 +7,7 @@ const fees = [
 
 export const Fees = () => {
   return (
-    <section id="fees" className="py-24 lg:py-32 bg-gradient-soft">
+    <section id="fees" className="py-24 lg:py-32">
       <div className="container grid lg:grid-cols-12 gap-12 lg:gap-16">
         <div className="lg:col-span-4">
           <span className="text-xs tracking-[0.3em] uppercase text-accent font-medium">Fees</span>

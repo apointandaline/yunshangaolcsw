@@ -15,8 +15,8 @@ const Index = () => {
       <main>
         <Intro />
         <Therapy />
-        <Fees />
         <Credentials />
+        <Fees />
         <Contact />
       </main>
       <SiteFooter />
