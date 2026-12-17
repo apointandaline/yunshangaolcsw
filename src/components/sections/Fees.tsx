@@ -24,8 +24,8 @@ export const Fees = () => {
                   <Icon className="h-5 w-5" />
                 </span>
                 <h3 className="mt-5 font-serif text-2xl text-foreground">{label}</h3>
-                <p className="mt-4 flex items-baseline gap-2">
-                  <span className="font-serif text-5xl text-primary">{price}</span>
+                <p className="mt-4 flex items-baseline gap-1.5">
+                  <span className="text-primary">{price}</span>
                   <span className="text-muted-foreground">{unit}</span>
                 </p>
                 <p className="mt-2 text-muted-foreground">{length}</p>
