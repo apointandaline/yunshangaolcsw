@@ -30,7 +30,7 @@ const misunderstandings = [
 const prose = "space-y-5 text-lg text-muted-foreground leading-relaxed";
 const subheading = "font-serif text-2xl sm:text-3xl text-foreground leading-tight text-balance";
 const triggerClass =
-  "relative z-10 h-14 sm:h-16 w-full rounded-full px-3 sm:px-8 text-base sm:text-lg font-medium gap-2 sm:gap-3 text-foreground/70 hover:text-foreground transition-colors duration-300 data-[state=active]:bg-transparent data-[state=active]:text-primary-foreground data-[state=active]:shadow-none";
+  "relative z-10 flex-col md:flex-row h-auto min-h-[5.25rem] md:h-24 w-full rounded-full px-3 md:px-4 lg:px-12 py-4 md:py-0 text-2xl sm:text-[1.6875rem] leading-tight sm:leading-tight whitespace-normal md:whitespace-nowrap font-medium gap-1 md:gap-4 text-foreground/70 hover:text-foreground transition-colors duration-300 data-[state=active]:bg-transparent data-[state=active]:text-primary-foreground data-[state=active]:shadow-none";
 const panelBase =
   "mt-10 focus-visible:ring-0 animate-in fade-in-0 duration-500 ease-out motion-reduce:animate-none";
 
@@ -68,7 +68,7 @@ export const Therapy = () => {
 
       <div className="container">
         <Tabs value={tab} onValueChange={setTab}>
-          <TabsList className="relative grid grid-cols-2 h-auto w-full max-w-3xl rounded-full bg-primary-soft/50 border border-border/60 p-1.5">
+          <TabsList className="relative grid grid-cols-2 h-auto w-full max-w-6xl rounded-[4rem] md:rounded-full bg-primary-soft/50 border border-border/60 p-1.5">
             {/* Sliding highlight behind the active tab */}
             <span
               aria-hidden="true"
@@ -77,11 +77,11 @@ export const Therapy = () => {
               }`}
             />
             <TabsTrigger value="individual" className={triggerClass}>
-              <User className="h-5 w-5" />
+              <User className="h-[1.875rem] w-[1.875rem] shrink-0" />
               Individual Therapy
             </TabsTrigger>
             <TabsTrigger value="couples" className={triggerClass}>
-              <Heart className="h-5 w-5" />
+              <Heart className="h-[1.875rem] w-[1.875rem] shrink-0" />
               Couples Therapy
             </TabsTrigger>
           </TabsList>
