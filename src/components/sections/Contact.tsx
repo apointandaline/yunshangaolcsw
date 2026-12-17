@@ -106,7 +106,7 @@ export const Contact = () => {
               {submitting ? "Sending…" : "Request Appointment"}
             </Button>
             <p className="text-xs text-muted-foreground text-center">
-              Your information is private and never shared. By submitting, you agree to be contacted regarding your
+              By submitting, you agree to be contacted regarding your
               inquiry.
             </p>
           </form>
