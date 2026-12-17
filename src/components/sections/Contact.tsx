@@ -14,7 +14,7 @@ export const Contact = () => {
     setSubmitting(true);
     setTimeout(() => {
       setSubmitting(false);
-      toast.success("Request received. Yunshan will be in touch within one business day.");
+      toast.success("Request received. Yunshan will be in touch.");
       (e.target as HTMLFormElement).reset();
     }, 700);
   };
