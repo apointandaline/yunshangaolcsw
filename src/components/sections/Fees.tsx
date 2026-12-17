@@ -11,7 +11,7 @@ export const Fees = () => {
       <div className="container grid lg:grid-cols-12 gap-12 lg:gap-16">
         <div className="lg:col-span-4">
           <span className="text-xs tracking-[0.3em] uppercase text-accent font-medium">Fees</span>
-          <h2 className="mt-4 font-serif text-4xl sm:text-5xl text-foreground leading-tight text-balance">
+          <h2 className="mt-4 font-serif text-[2.3125rem] text-foreground leading-tight text-balance">
             Fees and cancellation policy
           </h2>
         </div>
@@ -36,14 +36,14 @@ export const Fees = () => {
           <div className="mt-8 grid sm:grid-cols-2 gap-x-6 gap-y-8">
             <div>
               <h3 className="font-serif text-2xl text-foreground">Sliding scale</h3>
-              <p className="mt-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="mt-3 text-base text-muted-foreground leading-relaxed">
                 I offer a sliding scale for those who are eligible. This can be discussed in the initial
                 consultation.
               </p>
             </div>
             <div>
               <h3 className="font-serif text-2xl text-foreground">Cancellation policy</h3>
-              <p className="mt-3 text-lg text-muted-foreground leading-relaxed">
+              <p className="mt-3 text-base text-muted-foreground leading-relaxed">
                 I have a 48-hour cancellation policy, and I charge the full session fee for late cancellations and
                 no-shows. I do my best to accommodate last minute schedule changes, and if we can find a different
                 time to meet in the same week, the late fee is waived.

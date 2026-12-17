@@ -38,7 +38,7 @@ export const SiteHeader = () => {
             <a
               key={l.href}
               href={l.href}
-              className="text-sm text-foreground/75 hover:text-primary transition-colors"
+              className="text-[0.9375rem] text-foreground/75 hover:text-primary transition-colors"
             >
               {l.label}
             </a>

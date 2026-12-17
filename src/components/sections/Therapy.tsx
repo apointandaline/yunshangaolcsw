@@ -27,10 +27,10 @@ const misunderstandings = [
   },
 ];
 
-const prose = "space-y-5 text-lg text-muted-foreground leading-relaxed";
+const prose = "space-y-5 text-base text-muted-foreground leading-relaxed";
 const subheading = "font-serif text-2xl sm:text-3xl text-foreground leading-tight text-balance";
 const triggerClass =
-  "relative z-10 h-14 sm:h-16 w-full rounded-full px-3 sm:px-8 text-base sm:text-lg font-medium gap-2 sm:gap-3 text-foreground/70 hover:text-foreground transition-colors duration-300 data-[state=active]:bg-transparent data-[state=active]:text-primary-foreground data-[state=active]:shadow-none";
+  "relative z-10 h-14 sm:h-16 w-full rounded-full px-3 sm:px-8 text-base font-medium gap-2 sm:gap-3 text-foreground/70 hover:text-foreground transition-colors duration-300 data-[state=active]:bg-transparent data-[state=active]:text-primary-foreground data-[state=active]:shadow-none";
 const panelBase =
   "mt-10 focus-visible:ring-0 animate-in fade-in-0 duration-500 ease-out motion-reduce:animate-none";
 
@@ -88,7 +88,7 @@ export const Therapy = () => {
 
           <TabsContent value="individual" className={`${panelBase} slide-in-from-left-10`}>
             <article className="bg-card rounded-3xl p-8 lg:p-14 border border-border/60 shadow-soft">
-              <h2 className="font-serif text-4xl sm:text-5xl text-foreground leading-tight">Individual Therapy</h2>
+              <h2 className="font-serif text-[2.3125rem] text-foreground leading-tight">Individual Therapy</h2>
 
               <div className="mt-10 max-w-3xl">
                 <h3 className={subheading}>
@@ -126,7 +126,7 @@ export const Therapy = () => {
 
           <TabsContent value="couples" className={`${panelBase} slide-in-from-right-10`}>
             <article className="bg-card rounded-3xl p-8 lg:p-14 border border-border/60 shadow-soft">
-              <h2 className="font-serif text-4xl sm:text-5xl text-foreground leading-tight">Couples Therapy</h2>
+              <h2 className="font-serif text-[2.3125rem] text-foreground leading-tight">Couples Therapy</h2>
 
               <div className="mt-10 max-w-3xl">
                 <div className={prose}>
@@ -154,7 +154,7 @@ export const Therapy = () => {
                       </span>
                       <div>
                         <p className="font-serif text-xl text-foreground leading-snug">{claim}</p>
-                        <p className="mt-3 text-lg text-muted-foreground leading-relaxed">{body}</p>
+                        <p className="mt-3 text-base text-muted-foreground leading-relaxed">{body}</p>
                       </div>
                     </li>
                   ))}

@@ -25,7 +25,7 @@ export const Credentials = () => {
       <div className="container grid lg:grid-cols-12 gap-12 lg:gap-16">
         <div className="lg:col-span-4">
           <span className="text-xs tracking-[0.3em] uppercase text-accent font-medium">Credentials</span>
-          <h2 className="mt-4 font-serif text-4xl sm:text-5xl text-foreground leading-tight text-balance">
+          <h2 className="mt-4 font-serif text-[2.3125rem] text-foreground leading-tight text-balance">
             Education, licensure, and training
           </h2>
         </div>
@@ -39,7 +39,7 @@ export const Credentials = () => {
               <div>
                 <dt className="text-xs tracking-[0.2em] uppercase text-muted-foreground">{label}</dt>
                 {items.map((item) => (
-                  <dd key={item} className="mt-2 text-lg text-foreground/90 leading-relaxed">
+                  <dd key={item} className="mt-2 text-base text-foreground/90 leading-relaxed">
                     {item}
                   </dd>
                 ))}

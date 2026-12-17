@@ -35,7 +35,7 @@ export const Intro = () => {
             Individual &amp; couples therapy · New York &amp; New Jersey
           </p>
 
-          <div className="mt-8 space-y-5 text-lg text-muted-foreground leading-relaxed">
+          <div className="mt-8 space-y-5 text-base text-muted-foreground leading-relaxed">
             <p>
               Hello and welcome! My name is Yunshan Gao, and I’m a licensed clinical social worker based in New York.
               I work with individuals and couples in New York and New Jersey.
