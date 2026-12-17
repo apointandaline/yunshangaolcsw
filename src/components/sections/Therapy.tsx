@@ -68,7 +68,7 @@ export const Therapy = () => {
 
       <div className="container">
         <Tabs value={tab} onValueChange={setTab}>
-          <TabsList className="relative grid grid-cols-2 h-auto w-full max-w-3xl rounded-full bg-primary-soft/50 border border-border/60 p-1.5">
+          <TabsList className="relative mx-auto grid grid-cols-2 h-auto w-full max-w-3xl rounded-full bg-primary-soft/50 border border-border/60 p-1.5">
             {/* Sliding highlight behind the active tab */}
             <span
               aria-hidden="true"
@@ -88,9 +88,9 @@ export const Therapy = () => {
 
           <TabsContent value="individual" className={`${panelBase} slide-in-from-left-10`}>
             <article className="bg-card rounded-3xl p-8 lg:p-14 border border-border/60 shadow-soft">
-              <h2 className="font-serif text-[2.3125rem] text-foreground leading-tight">Individual Therapy</h2>
+              <h2 className="mx-auto max-w-3xl font-serif text-[2.3125rem] text-foreground leading-tight">Individual Therapy</h2>
 
-              <div className="mt-10 max-w-3xl">
+              <div className="mx-auto mt-10 max-w-3xl">
                 <h3 className={subheading}>
                   What’s your style in individual therapy and what’s it like working with you?
                 </h3>
@@ -126,9 +126,9 @@ export const Therapy = () => {
 
           <TabsContent value="couples" className={`${panelBase} slide-in-from-right-10`}>
             <article className="bg-card rounded-3xl p-8 lg:p-14 border border-border/60 shadow-soft">
-              <h2 className="font-serif text-[2.3125rem] text-foreground leading-tight">Couples Therapy</h2>
+              <h2 className="mx-auto max-w-3xl font-serif text-[2.3125rem] text-foreground leading-tight">Couples Therapy</h2>
 
-              <div className="mt-10 max-w-3xl">
+              <div className="mx-auto mt-10 max-w-3xl">
                 <div className={prose}>
                   <p>
                     I am trained in Emotionally Focused Therapy (EFT) for couples. Through the EFT lenses, each fight
@@ -164,11 +164,11 @@ export const Therapy = () => {
           </TabsContent>
         </Tabs>
 
-        <div className="mt-10">
+        <div className="mt-10 flex justify-center">
           <Button
             asChild
             variant="ghost"
-            className="-ml-3 text-primary hover:text-primary hover:bg-primary-soft/40 rounded-full"
+            className="text-primary hover:text-primary hover:bg-primary-soft/40 rounded-full"
           >
             <a href="#contact">
               Inquire about working together
