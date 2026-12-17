@@ -27,8 +27,7 @@ export const Contact = () => {
             Request your complimentary consultation.
           </h2>
           <p className="mt-6 text-muted-foreground leading-relaxed">
-            All inquiries are handled personally and confidentially. You can expect a thoughtful response within one
-            business day.
+            All inquiries are handled personally and confidentially.
           </p>
 
           <ul className="mt-10 space-y-5">
