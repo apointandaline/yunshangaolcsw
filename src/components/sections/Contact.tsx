@@ -36,8 +36,7 @@ export const Contact = () => {
           <div className="absolute inset-0 bg-gradient-to-r from-background via-background/85 to-background/40" />
         </div>
         <div className="container max-w-3xl">
-          <span className="text-xs tracking-[0.3em] uppercase text-accent font-medium">Begin</span>
-          <h2 className="mt-4 font-serif text-[2.3125rem] leading-[1.05] text-balance">
+          <h2 className="font-serif text-[2.3125rem] leading-[1.05] text-balance">
             Start your <em className="gold-text not-italic">next chapter</em>.
           </h2>
           <p className="mt-6 text-base text-muted-foreground leading-relaxed max-w-xl">
@@ -62,8 +61,7 @@ export const Contact = () => {
       <section id="contact" className="py-24 lg:py-32 bg-gradient-soft">
         <div className="container grid lg:grid-cols-12 gap-12 lg:gap-16">
           <div className="lg:col-span-5">
-            <span className="text-xs tracking-[0.3em] uppercase text-accent font-medium">Contact</span>
-            <h2 className="mt-4 font-serif text-[2.3125rem] leading-tight text-balance">
+            <h2 className="font-serif text-[2.3125rem] leading-tight text-balance">
               Request your complimentary consultation.
             </h2>
             <p className="mt-6 text-muted-foreground leading-relaxed">

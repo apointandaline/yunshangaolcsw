@@ -24,8 +24,7 @@ export const Credentials = () => {
     <section id="credentials" className="py-24 lg:py-32 bg-gradient-soft">
       <div className="container grid lg:grid-cols-12 gap-12 lg:gap-16">
         <div className="lg:col-span-4">
-          <span className="text-xs tracking-[0.3em] uppercase text-accent font-medium">Credentials</span>
-          <h2 className="mt-4 font-serif text-[2.3125rem] text-foreground leading-tight text-balance">
+          <h2 className="font-serif text-[2.3125rem] text-foreground leading-tight text-balance">
             Education, licensure, and training
           </h2>
         </div>

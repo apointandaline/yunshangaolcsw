@@ -27,8 +27,7 @@ export const Intro = () => {
 
         {/* Introduction */}
         <div className="lg:col-span-7 fade-in-up">
-          <span className="text-xs tracking-[0.3em] uppercase text-accent font-medium">Introduction</span>
-          <h1 className="mt-4 font-serif text-5xl sm:text-6xl text-foreground leading-[1.05] text-balance">
+          <h1 className="font-serif text-5xl sm:text-6xl text-foreground leading-[1.05] text-balance">
             Yunshan Gao, <span className="gold-text">LCSW</span>
           </h1>
           <p className="mt-4 text-sm tracking-[0.2em] uppercase text-muted-foreground">
